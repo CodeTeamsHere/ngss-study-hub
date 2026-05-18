@@ -1,0 +1,25 @@
+{
+  "name": "ngss-study-hub",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A free K-12 NGSS science study app with flashcards, quizzes, and an AI tutor",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "dependencies": {
+    "lucide-react": "^0.400.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "gh-pages": "^6.1.1",
+    "vite": "^5.3.1"
+  }
+}
